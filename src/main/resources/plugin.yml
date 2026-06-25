@@ -1,0 +1,16 @@
+name: OmnisysPrivateMessages
+version: '${project.version}'
+main: it.omnisys.plugin.OmnisysPrivateMessages
+api-version: 1.16
+load: STARTUP
+authors: [ Sgattix ]
+description: A simple private messages plugin
+commands:
+  msg:
+    description: A simple message command
+    usage: /<command>
+    aliases:
+      - message
+  reply:
+    description: A simple reply command
+    usage: /<command
